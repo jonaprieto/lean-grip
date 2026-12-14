@@ -5,6 +5,10 @@ Notable changes to grip. Format loosely follows
 changes to the core grade machinery can still happen between minor versions without
 much ceremony beyond what's noted here.
 
+## 0.4.4 — 2026-12-14
+
+- Ship the standard Apache-2.0 license text so GitHub detects it.
+
 ## 0.4.3 — 2026-11-20
 
 - Adopt Lean v4.36.0, with batteries, doc-gen4 and the property suite's Mathlib at v4.36.0.
